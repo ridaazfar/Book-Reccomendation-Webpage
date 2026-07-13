@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+
+    background-image: url("try.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+label{
+    font-family: lucida handwriting;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+div{
+    text-align: center;
+    font-size: 1.2em;
+    font-family: lucida handwriting;
+    color: white;
+}
+
+#result{
+    font-size: 20px;      /* Text size */
+    font-weight: bold;    /* Bold text */
+    color: white;         /* Text color */
+    text-align: center;   /* Center the text */
+    padding: 15px;
+    font-family: lucida handwriting;
+}
+
+button{
+    background-color:black;
+    border: none;
+    size: 2em;
+    color: white;
+    font-family: lucida handwriting;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+select{
+    font-size: 0.6em;
+    padding: 10px;
+    width: 200px;
+    height: 40px;
+    font-family: lucida handwriting;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: rgb(175, 3, 3);
+}
+
